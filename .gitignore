@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Original CTF challenge files
+**/artifacts/
+
+# macOS system files
+.DS_Store
+
