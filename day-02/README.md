@@ -1,6 +1,7 @@
 # Day 2 - Det glemte passord 
 
 **Solved**: 3 December 2026
+
 **Category**: Logical Reasoning, OSINT
 
 

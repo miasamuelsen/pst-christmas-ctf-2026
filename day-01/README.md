@@ -1,6 +1,7 @@
 # Day 1 - Julens feilsending 
 
 **Solved**: 3 December 2026
+
 **Category**: Digital Forensics
 
 My first day as an elf officer started with a suspicious email containing a photograph of a snowy forest. The photograph had accidentally been sent to the wrong elf and was believed to have information intended for a group planning to sabotage Christmas.

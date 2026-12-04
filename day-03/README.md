@@ -1,6 +1,7 @@
 # Day 3 - Nissens gaveliste 
 
 **Solved**: 4 December 2026
+
 **Category**: Database Analysis
 
 Someone had broken in to Santa's digital gift system to create chaos and send santa off track. The IT department had however managed to recover some of the database before shutting down the system. 
