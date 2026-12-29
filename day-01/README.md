@@ -10,7 +10,7 @@ My first day as an elf officer started with a suspicious email containing a phot
 
 When first looking at it, it was quite literally just a picture of some snow covered trees. I initially tried inspecting the image through the browser's developer tools, but I decided pretty quickly to import it to VS Code so I could investigate the actual file. 
 
-I started by cheching the file type:
+I started by checking the file type:
 
 ```bash
 file skog.png
@@ -50,3 +50,8 @@ So I think it is safe to assume that Rudolf is getting kidnapped before breakfas
 - `file`
 - ExifTool
 - CyberChef
+
+## Resources
+- [File command manual](https://manpages.debian.org/unstable/file/file.1.en.html) (Debian)
+- [File Upload Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html) (OWASP)
+- [ExifTool documentation](https://exiftool.org/exiftool_pod.html) (ExifTool)

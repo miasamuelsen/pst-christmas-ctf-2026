@@ -2,12 +2,11 @@
 
 **Solved**: 3 December 2026
 
-**Category**: Logical Reasoning, OSINT
-
+**Category**: Logical Reasoning
 
 One of my fellow elves had forgotten her password. Luckily, she had left behind a riddle and a collection of 30 words to help her remember it.
 
-I started this one out in good spirit, thinking it couldnt possibly be THAT hard. Well... A couple hours in had me close to ripping my hair out (allegedly). 
+I started this one out in good spirit, thinking it couldnt possibly be THAT hard. Well...
 
 ## Investigation 
 
