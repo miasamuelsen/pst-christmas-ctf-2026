@@ -6,9 +6,9 @@ These are my writeups for **PST's Christmas CTF 2026**, where you play an elf of
 
 ## Why I am doing this
 
-I started this CTF on December 3rd, which was right in the middle of exam season, so I decided pretty early on that I would do this at my own pace. I want to be able to come back to these writeups in a few months and still understand what I did and why.
+As a final-year cybersecurity student, I wanted to challenge myself outside of my university assignments and get some more hands-on experience. This is my very first CTF, and I started on December 3rd, right in the middle of exam season. So I decided pretty early on that I would do this at my own pace. I want to be able to come back to these writeups in a few months and still understand what I did and why.
 
-So that is also why every writeup includes my thought process along the way, including the wrong turns, failed attempts and assumptions that turned out to be, well, wrong. I also try to link each challenge to a real-life security scenario in my reflections, as I want to understand where and how I could actually apply what I am learning.
+That is also why every writeup includes my thought process along the way, including the wrong turns, failed attempts and assumptions that turned out to be, well, wrong. I also try to link each challenge to a real-life security scenario in my reflections, as I want to understand where and how I could actually apply what I am learning.
 
 ## Challenges
 

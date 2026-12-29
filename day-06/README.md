@@ -1,6 +1,6 @@
 # Day 6 - Ute av syne, ute av sinn
 
-**Solved**: 27 December 2026
+**Solved**: 28 December 2026
 
 **Category**: Source Code Analysis, Digital Forensics
 
@@ -72,7 +72,7 @@ git show 3cac9ee
 
 What I found interesting about this commit in particular was that it documented a change to the database configuration. The original password had been replaced with a placeholder, but the earlier version was still there in the Git history. And I would say there is a slight difference between cleaning something up and actually getting rid of it. 
 
-So the next thing I did was put the original password  back into `database-config.ts`, saved, refreshed the oage and entered the `mislykket julebakst` password again. And now it worked and I got the flag. 
+So the next thing I did was put the original password  back into `database-config.ts`, saved, refreshed the page and entered the `mislykket julebakst` password again. And now it worked and I got the flag. 
 
 ![The flag](screenshots/flag.png)
 

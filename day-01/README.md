@@ -17,11 +17,11 @@ file skog.png
 ```
 ![Initial file analysis](screenshots/file-analysis.png)
 
-So, apparently someone is planning to kidnap Rudolf. 
+So, apparently someone is planning to kidnap Rudolf. And apparently my PNG is actually a JPEG.
 
 Before running the command I had no particular reason to question the .png extension. But looking back, that assumption is quite interesting from a security perspective, especially considering how easily a file can be renamed without changing its actual contents. Imagine how often we make similar assumptions without actually verifying what a file contains. We could potentially be overlooking a malicious attachment, like an executable pretending to be an innocent PDF. 
 
-### Metdadata analysis
+### Metadadata analysis
 
 Since the initial investigation revealed both EXIF metadata and a suspicious comment, I wanted to see what else was stored within the file.
 

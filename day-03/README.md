@@ -37,9 +37,9 @@ So this introduced me to `SUBSTR()`, which let me examine the prefixes and suffi
 
 I noticed that some combinations looked like altered versions of the ones I had already recognized, like JEL instead of JUL. Thinking about this I had some options, like certain prefixes and suffixes might normally belong together, meaning an unusual combination could mean manipulation. Maybe the normal combinations would occur often, while the manipulated ones occur less - or even just once? And if they do, they probably make up a hidden message.
 
-But how do I investigate this with my lack of SQLite knowledge? This time I did not want AI to help me, it kinda felt like I took the easy route. I used the official SQLite documentation and tried building my own query. I could not get it to work, so I had to admit defeat and ask Claude to help me understand what I was doing wrong.
+This was probably the challenge where I needed the most guidance so far. I was comfortable navigating the database, writing basic queries and developing my own hypotheses, but I needed some help understanding unfamiliar SQL functions and figuring out what I was doing wrong.
 
-What did I do wrong you might ask? :D My headspace was in Python still, and I started counting from 0 instead of 1. In Python the first character is at position 0, but SUBSTR() in SQLite starts at 1, so everything was shifted by one. I might also have messed up the GROUP BY.. but I would say lesson learned!say lesson learned!
+What did I do wrong you might ask? My headspace was in Python still, and I started counting from 0 instead of 1. In Python the first character is at position 0, but SUBSTR() in SQLite starts at 1, so everything was shifted by one. I might also have messed up the GROUP BY.. but I would say lesson learned!
 
 ![Frequency analysis](screenshots/frequency-analysis.png)
 

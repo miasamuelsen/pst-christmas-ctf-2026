@@ -92,7 +92,7 @@ And I was right about the flag.
 
 ## Reflection
 
-This one had a lot of layers: Base64, gzip, JSON, AES-CBC and finally a PNG. Everything kept lookiing like gibberish until I figured out what it actually was, and the answer was almost always in the first few bytes. I had to read up on some concepts along the way (like IVs and why `å`can ruin the entire key), but I kept digging and reading until I understood what to do and why. 
+This one had a lot of layers: Base64, gzip, JSON, AES-CBC and finally a PNG. Everything kept lookiing like gibberish until I figured out what it actually was, and the answer was almost always in the first few bytes. I had to read up on some concepts along the way (like IVs and why `å` can ruin the entire key), but I kept digging and reading until I understood what to do and why. 
 
 So the lesson I keep learning is to not trust what things look like blindly. It could be perfect for an attacker to hide malicious code inside Base64 or compressed data, exactly because it looks like harmless text. Being able to peel off the layers and check what is ACTUALLY underneath is a pretty important skill in cybersec. 
 
